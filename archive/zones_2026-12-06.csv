@@ -1,0 +1,71 @@
+rang,nom,province,niveau_risque,probabilite,impact,classe_prob,classe_impact,statut,evolution_7j,niveau_j7,rang_j7,alerte_7j,cas_cumules,deces_cumules,survivants_estimes,cas_21j,cas_21j_prec,incidence_21j_100k,tendance,letalite_42j,jours_depuis_dernier_cas,pression_importation,rang_pression,pression_mobilite,rang_mobilite,alerte_precoce,rang_actif,niveau_securite,acces_terrain,acled_evt_90j,acled_morts_90j,population,fs_10k,privation,oracle_site,oracle_statut,oracle_commentaire,temps_Bunia_min,temps_Butembo_min,attraction_Bunia,attraction_Butembo
+1,Rwampara,Ituri,Très élevé,0.883,0.692,Élevée,Élevé,Active,Stable,Très élevé,1,,1308,500,808,75,48,29.7,1.55,0.66,0,287.3,,1.93,,Non,6,Non renseigné,Non renseigné,,,252324,2.06,0.83,Bunia,Intervention en cours,,47,253,Oui,Non
+2,Katwa,Nord-Kivu,Très élevé,0.863,0.699,Élevée,Élevé,Active,Stable,Très élevé,2,,744,483,261,47,36,7.7,1.3,0.94,0,416.8,,1.99,,Non,7,Non renseigné,Non renseigné,,,612242,3.63,0.81,Butembo,En préparation,3 CTE ciblés,242,19,Non,Oui
+3,Beni,Nord-Kivu,Élevé,0.907,0.546,Élevée,Moyen,Active,Stable,Élevé,4,,1245,819,426,351,273,81.8,1.28,0.64,0,274.7,,0.893,,Non,1,Non renseigné,Non renseigné,,,428854,5.32,0.81,,,,190,72,Non,Oui
+4,Oicha,Nord-Kivu,Élevé,0.906,0.484,Élevée,Moyen,Active,Stable,Élevé,3,,216,92,124,85,57,30.9,1.48,0.42,0,326.4,,0.726,,Non,5,Non renseigné,Non renseigné,,,274998,1.96,0.82,,,,206,140,Non,Oui
+5,Bunia,Ituri,Élevé,0.838,0.601,Élevée,Moyen,Active,Stable,Élevé,6,,2247,830,1417,149,149,29.3,1,0.56,0,267.9,,2.12,,Non,2,Non renseigné,Non renseigné,,,509060,3.14,0.82,,,,0,245,Oui,Non
+6,Nizi,Ituri,Élevé,0.834,0.521,Élevée,Moyen,Active,Stable,Élevé,5,,922,354,568,41,42,31.6,0.98,0.58,1,320.3,,0.763,,Non,11,Non renseigné,Non renseigné,,,129697,4.55,0.81,,,,27,269,Oui,Non
+7,Musienene,Nord-Kivu,Élevé,0.818,0.611,Élevée,Moyen,Active,Stable,Élevé,12,,207,106,101,38,12,10.9,3,0.62,0,267.9,,0.552,,Non,12,Non renseigné,Non renseigné,,,348392,2.18,0.82,,,,305,65,Non,Oui
+8,Kalunguta,Nord-Kivu,Élevé,0.814,0.425,Élevée,Moyen,Active,Stable,Élevé,9,,145,74,71,23,32,12,0.73,0.67,0,520.7,,0.471,,Non,14,Non renseigné,Non renseigné,,,191732,5.48,0.81,,,,209,43,Non,Oui
+9,Lita,Ituri,Élevé,0.806,0.437,Élevée,Moyen,Active,Stable,Élevé,7,,383,187,196,32,29,28.2,1.1,0.41,2,286.6,,0.561,,Non,13,Non renseigné,Non renseigné,,,113364,2.38,0.81,Bunia,Intervention en cours,,48,277,Oui,Non
+10,Masereka,Nord-Kivu,Élevé,0.794,0.617,Élevée,Moyen,Active,Stable,Élevé,11,,76,25,51,21,16,7,1.29,0.32,0,320.7,,0.393,,Non,16,Non renseigné,Non renseigné,,,298636,0.74,0.81,,,,286,63,Non,Oui
+11,Mangala,Ituri,Élevé,0.76,0.352,Élevée,Moyen,Active,Stable,Élevé,8,,491,189,302,41,63,45.7,0.66,0.2,0,189.1,,0,,Non,10,Non renseigné,Non renseigné,,,89713,2.9,0.83,,,,102,344,Oui,Non
+12,Mambasa,Ituri,Élevé,0.709,0.424,Élevée,Moyen,Active,Stable,Élevé,13,,204,118,86,45,76,29.8,0.6,0.67,0,115.1,,0.496,,Non,8,Non renseigné,Non renseigné,,,150807,5.04,0.87,,,,309,282,Non,Non
+13,Mongbwalu,Ituri,Élevé,0.658,0.439,Élevée,Moyen,Active,Stable,Élevé,14,,761,382,379,22,22,13.9,1,0.82,0,79.6,,0.93,,Non,15,Non renseigné,Non renseigné,,,157714,5.71,0.86,,,,232,442,Non,Non
+14,Kyondo,Nord-Kivu,Modéré,0.794,0.464,Moyenne,Moyen,Active,Stable,Modéré,16,,67,30,37,17,5,6.3,3,0.41,1,313.7,,0.416,,Non,18,Non renseigné,Non renseigné,,,270344,1.74,0.8,,,,292,82,Non,Oui
+15,Butembo,Nord-Kivu,Modéré,0.782,0.653,Moyenne,Moyen,Active,Stable,Modéré,17,,374,231,143,19,23,6.6,0.83,0.88,0,433.1,,1.12,,Non,17,Non renseigné,Non renseigné,,,289378,4.22,0.81,Butembo,En préparation,3 CTE ciblés,245,0,Non,Oui
+16,Fataki,Ituri,Modéré,0.735,0.508,Moyenne,Moyen,Active,Stable,Modéré,18,,97,32,65,10,3,6.3,2.75,0.08,0,211.5,,0.114,,Non,19,Non renseigné,Non renseigné,,,158032,2.28,0.83,,,,96,338,Oui,Non
+17,Lubero,Nord-Kivu,Modéré,0.707,0.57,Moyenne,Moyen,Active,Stable,Modéré,22,,55,20,35,9,5,2.4,1.67,0.43,3,239.7,,0.183,,Non,20,Non renseigné,Non renseigné,,,377506,0.98,0.83,,,,323,99,Non,Oui
+18,Vuhovi,Nord-Kivu,Modéré,0.704,0.523,Moyenne,Moyen,Active,Stable,Modéré,15,,72,25,47,6,10,3.9,0.64,0.44,3,420.5,,0,,Non,21,Non renseigné,Non renseigné,,,151953,2.9,0.81,,,,253,37,Non,Oui
+19,Nyankunde,Ituri,Modéré,0.699,0.412,Moyenne,Moyen,Active,Stable,Modéré,19,,146,48,98,4,6,4.3,0.71,0.6,13,363.6,,0.226,,Non,24,Non renseigné,Non renseigné,,,94004,5.21,0.86,,,,59,210,Oui,Non
+20,Drodro,Ituri,Modéré,0.696,0.542,Moyenne,Moyen,Active,Stable,Modéré,23,,19,9,10,3,1,1.5,2,,5,277.7,,0.296,,Non,25,Non renseigné,Non renseigné,,,199996,3,0.82,,,,61,303,Oui,Non
+21,Biena,Nord-Kivu,Modéré,0.637,0.391,Moyenne,Moyen,Active,Stable,Modéré,20,,34,14,20,5,5,3.7,1,0.6,4,211.2,,0.012,,Non,23,Non renseigné,Non renseigné,,,136159,5.88,0.84,,,,340,120,Non,Oui
+22,Komanda,Ituri,Modéré,0.598,0.352,Moyenne,Moyen,Active,Stable,Modéré,21,,196,124,72,1,2,0.5,0.67,,18,429.3,,0.675,,Non,34,Non renseigné,Non renseigné,,,219948,6.59,0.86,,,,129,134,Oui,Non
+23,Bambu,Ituri,Modéré,0.58,0.51,Moyenne,Moyen,Active,Stable,Modéré,25,,221,51,170,1,2,0.7,0.67,,9,291.3,,0.938,,Non,31,Non renseigné,Non renseigné,,,136151,3.75,0.83,,,,54,296,Oui,Non
+24,Kibirizi,Nord-Kivu,Modéré,0.543,0.513,Moyenne,Moyen,Active,Stable,Modéré,26,,1,1,0,1,0,0.5,2,,14,128.2,,0,,Non,33,Non renseigné,Non renseigné,,,185416,1.35,0.82,,,,400,177,Non,Oui
+25,Ariwara,Ituri,Modéré,0.529,0.593,Moyenne,Moyen,Active,Stable,Modéré,27,,11,2,9,3,0,1,4,,12,30.2,,0.053900000000000003,,Non,26,Non renseigné,Non renseigné,,,314730,2.45,0.82,,,,355,597,Non,Non
+26,Nia Nia,Ituri,Modéré,0.519,0.417,Moyenne,Moyen,Active,Stable,Modéré,29,,351,209,142,5,8,5.4,0.67,0.92,3,46.7,,0.323,,Non,22,Non renseigné,Non renseigné,,,91756,10.57,0.86,,,,438,411,Non,Non
+27,Rimba,Ituri,Modéré,0.516,0.653,Moyenne,Moyen,Active,Stable,Modéré,28,,31,7,24,2,7,0.9,0.38,,4,139,,0.0515,,Non,28,Non renseigné,Non renseigné,,,222282,2.34,0.83,,,,159,401,Oui,Non
+28,Kambala,Ituri,Modéré,0.498,0.48,Moyenne,Moyen,Active,Stable,Modéré,24,,4,1,3,1,1,0.7,1,,9,112.5,,0.0168,,Non,32,Non renseigné,Non renseigné,,,140956,2.91,0.85,,,,188,429,Non,Non
+29,Aru,Ituri,Modéré,0.487,0.621,Moyenne,Moyen,Active,Stable,Modéré,30,,28,9,19,2,1,0.6,1.5,,9,46.1,,0.0704,,Non,29,Non renseigné,Non renseigné,,,329667,1.43,0.82,,,,304,545,Non,Non
+30,Mahagi,Ituri,Modéré,0.476,0.55,Moyenne,Moyen,Active,En hausse,Faible,48,,7,2,5,1,1,0.4,1,,5,102.3,,0.0916,,Non,35,Non renseigné,Non renseigné,,,247893,2.94,0.78,,,,198,440,Non,Non
+31,Gety,Ituri,Modéré,0.178,0.391,Moyenne,Moyen,"Touchée, sans cas récent",Stable,Modéré,31,,11,7,4,0,0,0,,,56,267.2,1,0.153,3,Oui,,Non renseigné,Non renseigné,,,143442,4.81,0.85,,,,84,255,Oui,Non
+32,Boga,Ituri,Modéré,0.174,0.354,Moyenne,Moyen,"Touchée, sans cas récent",Stable,Modéré,32,,2,2,0,0,0,0,,,104,248.9,2,0.0471,11,Oui,,Non renseigné,Non renseigné,,,72028,4.3,0.83,,,,186,201,Non,Non
+33,Tchomia,Ituri,Modéré,0.167,0.392,Moyenne,Moyen,"Touchée, sans cas récent",En hausse,Faible,42,,86,27,59,0,1,0,0.5,,38,236.3,3,0.419,1,Oui,,Non renseigné,Non renseigné,,,83917,4.29,0.81,,,,83,303,Oui,Non
+34,Kamango,Nord-Kivu,Modéré,0.163,0.469,Moyenne,Moyen,Jamais touchée,Stable,Modéré,33,,0,0,0,0,0,0,,,,225.1,4,0.0933,6,Oui,,Non renseigné,Non renseigné,,,111428,1.08,0.79,,,,281,192,Non,Non
+35,Rethy,Ituri,Modéré,0.145,0.533,Moyenne,Moyen,Jamais touchée,Stable,Modéré,34,,0,0,0,0,0,0,,,,179.5,6,0.0419,13,Oui,,Non renseigné,Non renseigné,,,215654,2.92,0.82,,,,128,370,Oui,Non
+36,Kayna,Nord-Kivu,Modéré,0.141,0.602,Moyenne,Moyen,"Touchée, sans cas récent",En hausse,Faible,45,Nouvelle alerte,3,2,1,0,0,0,,,65,174.9,7,0.0616,8,Oui,,Non renseigné,Non renseigné,,,322628,2.76,0.84,,,,364,140,Non,Oui
+37,Mabalako,Nord-Kivu,Modéré,0.876,0.272,Élevée,Faible,Active,Stable,Modéré,36,,179,65,114,45,34,22.8,1.31,0.37,1,428.2,,0.431,,Non,9,Non renseigné,Non renseigné,,,197136,5.48,0.81,,,,228,82,Non,Oui
+38,Mutwanga,Nord-Kivu,Modéré,0.868,0.33,Élevée,Faible,Active,En baisse,Élevé,10,,201,77,124,86,71,33.7,1.21,0.42,0,268.6,,0.313,,Non,4,Non renseigné,Non renseigné,,,255278,3.76,0.81,,,,279,154,Non,Oui
+39,Mandima,Ituri,Modéré,0.695,0.274,Élevée,Faible,Active,Stable,Modéré,37,,765,377,388,130,202,45.4,0.65,0.43,0,47.2,,0.991,,Non,3,Non renseigné,Non renseigné,,,286637,4.88,0.83,,,,517,296,Non,Non
+40,Kirotshe,Nord-Kivu,Modéré,0.062,0.677,Faible,Élevé,Jamais touchée,Stable,Modéré,38,,0,0,0,0,0,0,,,,64.2,22,0,,Non,,Non renseigné,Non renseigné,,,541955,0.55,0.79,,,,486,262,Non,Non
+41,Masisi,Nord-Kivu,Modéré,0.029,0.677,Faible,Élevé,Jamais touchée,Stable,Modéré,39,,0,0,0,0,0,0,,,,34.6,28,0,,Non,,Non renseigné,Non renseigné,,,356754,0.87,0.84,,,,560,336,Non,Non
+42,Katoyi,Nord-Kivu,Modéré,0.018,0.678,Faible,Élevé,Jamais touchée,Stable,Modéré,40,,0,0,0,0,0,0,,,,29.6,30,0,,Non,,Non renseigné,Non renseigné,,,253835,0.87,0.85,,,,578,355,Non,Non
+43,Lolwa,Ituri,Faible,0.628,0.312,Moyenne,Faible,Active,Stable,Faible,44,Alerte confirmée (cas notifiés),39,11,28,2,1,4.8,1.5,,0,174.4,,0.0775,,Non,27,Non renseigné,Non renseigné,,,41314,15.73,0.88,,,,193,270,Non,Non
+44,Kilo,Ituri,Faible,0.554,0.318,Moyenne,Faible,Active,Stable,Faible,41,,44,16,28,1,5,2.3,0.33,,20,274.2,,0,,Non,30,Non renseigné,Non renseigné,,,43139,8.58,0.83,,,,74,284,Oui,Non
+45,Manguredjipa,Nord-Kivu,Faible,0.149,0.316,Moyenne,Faible,"Touchée, sans cas récent",Stable,Faible,43,,16,5,11,0,0,0,,,49,180.2,5,0.00916,21,Oui,,Non renseigné,Non renseigné,,,68014,8.38,0.87,,,,380,159,Non,Oui
+46,Jiba,Ituri,Faible,0.134,0.41,Faible,Moyen,Jamais touchée,En baisse,Modéré,35,Alerte levée,0,0,0,0,0,0,,,,168.3,8,0,,Non,,Non renseigné,Non renseigné,,,75957,6.45,0.83,,,,126,368,Oui,Non
+47,Damas,Ituri,Faible,0.13,0.394,Faible,Moyen,"Touchée, sans cas récent",Stable,Faible,46,,41,10,31,0,0,0,,,49,142.6,9,0.168,2,Non,,Non renseigné,Non renseigné,,,94820,4.64,0.86,,,,154,396,Oui,Non
+48,Linga,Ituri,Faible,0.123,0.472,Faible,Moyen,Jamais touchée,Stable,Faible,47,,0,0,0,0,0,0,,,,134.7,10,0,,Non,,Non renseigné,Non renseigné,,,108266,4.53,0.83,,,,157,399,Oui,Non
+49,Rutshuru,Nord-Kivu,Faible,0.109,0.627,Faible,Moyen,Jamais touchée,Stable,Faible,50,,0,0,0,0,0,0,,,,107.5,11,0,,Non,,Non renseigné,Non renseigné,,,343487,0.64,0.74,,,,424,200,Non,Non
+50,Logo,Ituri,Faible,0.101,0.534,Faible,Moyen,"Touchée, sans cas récent",Stable,Faible,49,,14,11,3,0,0,0,,,62,102,12,0.106,5,Non,,Non renseigné,Non renseigné,,,216944,3,0.79,,,,199,440,Non,Non
+51,Bambo,Nord-Kivu,Faible,0.098,0.473,Faible,Moyen,Jamais touchée,Stable,Faible,51,,0,0,0,0,0,0,,,,94,13,0.0117,20,Non,,Non renseigné,Non renseigné,,,134970,1.11,0.77,,,,438,215,Non,Non
+52,Alimbongo,Nord-Kivu,Faible,0.094,0.493,Faible,Moyen,"Touchée, sans cas récent",Stable,Faible,52,,6,4,2,0,1,0,0.5,,37,92.1,14,0.0156,18,Non,,Non renseigné,Non renseigné,,,296821,2.06,0.84,,,,440,217,Non,Non
+53,Rwanguba,Nord-Kivu,Faible,0.091,0.525,Faible,Moyen,Jamais touchée,Stable,Faible,53,,0,0,0,0,0,0,,,,87.9,15,0,,Non,,Non renseigné,Non renseigné,,,320999,2.4,0.72,,,,448,224,Non,Non
+54,Binza,Nord-Kivu,Faible,0.083,0.441,Faible,Moyen,Jamais touchée,Stable,Faible,56,,0,0,0,0,0,0,,,,79.2,16,0,,Non,,Non renseigné,Non renseigné,,,191406,1.46,0.75,,,,468,244,Non,Non
+55,Nyiragongo,Nord-Kivu,Faible,0.08,0.611,Faible,Moyen,Jamais touchée,Stable,Faible,57,,0,0,0,0,0,0,,,,77.2,17,0.0536,10,Non,,Non renseigné,Non renseigné,,,248139,1.21,0.69,,,,463,240,Non,Non
+56,Goma,Nord-Kivu,Faible,0.076,0.657,Faible,Moyen,"Touchée, sans cas récent",Stable,Faible,58,,1,0,1,0,0,0,,,157,75,18,0.122,4,Non,,Non renseigné,Non renseigné,,,282838,1.13,0.69,,,,467,243,Non,Non
+57,Nyarambe,Ituri,Faible,0.072,0.485,Faible,Moyen,Jamais touchée,Stable,Faible,54,,0,0,0,0,0,0,,,,74.8,19,0.0565,9,Non,,Non renseigné,Non renseigné,,,273931,3.8,0.74,,,,237,478,Non,Non
+58,Karisimbi,Nord-Kivu,Faible,0.069,0.534,Faible,Moyen,Jamais touchée,Stable,Faible,59,,0,0,0,0,0,0,,,,74.2,20,0.0842,7,Non,,Non renseigné,Non renseigné,,,403401,3.4,0.69,,,,468,245,Non,Non
+59,Aungba,Ituri,Faible,0.065,0.519,Faible,Moyen,"Touchée, sans cas récent",Stable,Faible,55,,12,5,7,0,0,0,,,108,72.3,21,0.0336,16,Non,,Non renseigné,Non renseigné,,,216787,2.68,0.84,,,,248,490,Non,Non
+60,Angumu,Ituri,Faible,0.058,0.401,Faible,Moyen,Jamais touchée,Stable,Faible,60,,0,0,0,0,0,0,,,,61.1,23,0.0284,17,Non,,Non renseigné,Non renseigné,,,103693,5.88,0.76,,,,260,502,Non,Non
+61,Birambizo,Nord-Kivu,Faible,0.054,0.525,Faible,Moyen,Jamais touchée,Stable,Faible,61,,0,0,0,0,0,0,,,,60.5,24,0,,Non,,Non renseigné,Non renseigné,,,127939,1.17,0.79,,,,493,269,Non,Non
+62,Mweso,Nord-Kivu,Faible,0.051,0.631,Faible,Moyen,Jamais touchée,Stable,Faible,62,,0,0,0,0,0,0,,,,58,25,0,,Non,,Non renseigné,Non renseigné,,,289637,0.86,0.82,,,,496,273,Non,Non
+63,Pinga,Nord-Kivu,Faible,0.04,0.502,Faible,Moyen,Jamais touchée,Stable,Faible,63,,0,0,0,0,0,0,,,,46.4,26,0.036,15,Non,,Non renseigné,Non renseigné,,,101157,1.98,0.87,,,,523,300,Non,Non
+64,Biringi,Ituri,Faible,0.033,0.455,Faible,Moyen,Jamais touchée,Stable,Faible,64,,0,0,0,0,0,0,,,,40.8,27,0.0384,14,Non,,Non renseigné,Non renseigné,,,182556,3.62,0.86,,,,317,559,Non,Non
+65,Adja,Ituri,Faible,0.025,0.469,Faible,Moyen,"Touchée, sans cas récent",Stable,Faible,65,,11,1,10,0,0,0,,,61,30.9,29,0.00194,23,Non,,Non renseigné,Non renseigné,,,126933,3.94,0.84,,,,365,606,Non,Non
+66,Kibua,Nord-Kivu,Faible,0.014,0.486,Faible,Moyen,Jamais touchée,Stable,Faible,66,,0,0,0,0,0,0,,,,27,31,0,,Non,,Non renseigné,Non renseigné,,,63615,2.67,0.88,,,,590,366,Non,Non
+67,Adi,Ituri,Faible,0.011,0.639,Faible,Moyen,Jamais touchée,Stable,Faible,67,,0,0,0,0,0,0,,,,23.4,32,0.00889,22,Non,,Non renseigné,Non renseigné,,,285383,2.35,0.88,,,,397,638,Non,Non
+68,Laybo,Ituri,Faible,0.007,0.487,Faible,Moyen,Jamais touchée,Stable,Faible,68,,0,0,0,0,0,0,,,,22.7,33,0.014,19,Non,,Non renseigné,Non renseigné,,,193238,3.21,0.86,,,,410,651,Non,Non
+69,Itebero,Nord-Kivu,Faible,0.004,0.497,Faible,Moyen,Jamais touchée,Stable,Faible,69,,0,0,0,0,0,0,,,,8,34,0,,Non,,Non renseigné,Non renseigné,,,96851,2.27,0.87,,,,737,513,Non,Non
+70,Walikale,Nord-Kivu,Faible,0,0.526,Faible,Moyen,Jamais touchée,Stable,Faible,70,,0,0,0,0,0,0,,,,7.7,35,0.0454,12,Non,,Non renseigné,Non renseigné,,,176259,1.02,0.85,,,,743,520,Non,Non
